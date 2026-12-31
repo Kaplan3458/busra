@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Özel sipariş | Büşra Özdoğan Ceramic Studio</title>
+<meta name="description" content="Aklındaki kupayı, tabağı ya da figürü anlat, birlikte tasarlayalım.">
+<meta name="theme-color" content="#D6DFC8">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Özel sipariş | Büşra Özdoğan Ceramic Studio">
+<meta property="og:description" content="Aklındaki kupayı, tabağı ya da figürü anlat, birlikte tasarlayalım.">
+<meta property="og:image" content="img/paylasim.jpg">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust benekli">
+  <a class="logo" href="index.html" aria-label="Büşra Özdoğan Ceramic Studio, ana sayfa"><img src="img/simge.svg" alt="" width="56" height="62"><img src="img/imza.svg" alt="" width="190" height="54"></a>
+  <nav class="menu" aria-label="Ana menü"><a href="index.html#eserler">Eserler</a><a href="workshop.html">Workshop</a><a href="ozel-siparis.html" aria-current="page">Özel sipariş</a><a href="index.html#atolye">Atölye</a><a href="begendiklerim.html">Beğendiklerim<span class="sayi" data-begeni-sayisi hidden></span></a></nav>
+</header>
+<main id="icerik">
+<svg class="dalga" style="background: linear-gradient(var(--adacayi) 72%, var(--krem) 72%)" viewBox="0 0 1360 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22C90 8 170 30 290 20S500 8 640 21S860 32 990 17S1230 12 1360 24V44H0Z" fill="var(--krem)"/></svg>
+<div class="ikili ozel-sayfa">
+  <div>
+    <h1 class="sayfa-baslik">Aklındaki parçayı anlat</h1>
+    <p class="sayfa-yazi">Bir isim, evdeki kedi, özel bir tarih ya da sevdiğin bir çiçek. Birkaç cümle yaz, mesajını hazırlayalım, WhatsApp'tan birlikte netleştirelim.</p>
+    <h2 class="kucuk-baslik">Nasıl ilerliyor?</h2>
+    <ol class="adimlar">
+      <li>Fikrini yazarsın, varsa fotoğrafını WhatsApp'tan gönderirsin.</li>
+      <li>Boyut, çizim, fiyat ve teslim tarihini birlikte belirleriz.</li>
+      <!-- GEÇİCİ: süre örnektir. --><li>Onayından sonra parçan atölyede yapılır, yaklaşık 3 haftada hazır olur.</li>
+    </ol>
+  </div>
+  <form class="kutu form" id="siparis-form">
+    <label for="s-tur">Ne istiyorsun?</label>
+    <select id="s-tur"><option>Kupa</option><option>Tabak</option><option>Kupa ve tabak takımı</option><option>Figür</option><option>Başka bir şey</option></select>
+    <label for="s-fikir">Aklındaki fikir</label>
+    <textarea id="s-fikir" rows="5" required placeholder="Örneğin üstünde kedimin çizimi olan bir kupa"></textarea>
+    <label for="s-adet">Kaç adet?</label>
+    <input id="s-adet" type="number" min="1" value="1" inputmode="numeric" required>
+    <label for="s-tarih">Ne zamana lazım? <span>İstersen boş bırak</span></label>
+    <input id="s-tarih" type="date">
+    <button class="dugme" type="submit"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.6-4.6A8 8 0 1 1 9 19z"/></svg>WhatsApp'ta aç</button>
+    <p class="not">Bilgilerin sitede saklanmaz. Mesajı WhatsApp'ta görür, sen gönderirsin.</p>
+  </form>
+</div>
+</main>
+<svg class="dalga" style="background: linear-gradient(var(--krem) 72%, var(--yesil) 72%)" viewBox="0 0 1360 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22C90 8 170 30 290 20S500 8 640 21S860 32 990 17S1230 12 1360 24V44H0Z" fill="var(--yesil)"/></svg>
+<footer class="alt koyu">
+  <div class="logo"><img src="img/simge-krem.svg" alt="" width="70" height="78"><img src="img/imza-krem.svg" alt="Büşra Özdoğan" width="204" height="58"></div>
+  <nav aria-label="İletişim"><a href="https://wa.me/905315559825" data-whatsapp="">0531 555 98 25</a><a href="mailto:busraozdogaan@gmail.com">busraozdogaan@gmail.com</a><a href="https://www.instagram.com/busraozdoganceramicstudio/">Instagram</a><a href="yorum-yaz.html">Yorum yaz</a></nav>
+</footer>
+<script src="js/urunler.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

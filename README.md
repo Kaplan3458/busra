@@ -17,9 +17,11 @@ Kurulum gerektirmeyen, GitHub Pages'te doğrudan çalışan bir site. Satış Wh
 - [ ] `js/urunler.js`: fiyatlar, ölçüler ve bakım bilgileri örnek, gerçekleriyle değiştirin.
 - [ ] `workshop.html`: süre, kişi sayısı, ücret ve teslim süresi örnek.
 - [ ] `index.html`: çalışma saatleri örnek (Salı–Pazar, 11.00–19.00).
+- [ ] `index.html`: kargo ücreti (150 TL), ücretsiz kargo sınırı (3.000 TL), süre (3 iş günü) ve kırılma durumunda değişim ya da iade örnek. Yayında bunlar müşteriye verilmiş söz sayılır.
+- [ ] `ozel-siparis.html`: 3 haftalık süre örnek.
 - [ ] WhatsApp numarasını deneyin.
 - [ ] `img` klasöründeki fotoğrafları asıllarıyla değiştirin (aynı dosya adıyla yüklemek yeterli).
-- [ ] Bağlantı paylaşılınca görsel çıkması için üç sayfada `og:image` satırına tam adresi yazın: `https://.../img/paylasim.jpg`
+- [ ] Bağlantı paylaşılınca görsel çıkması için sayfalardaki `og:image` satırına tam adresi yazın: `https://.../img/paylasim.jpg`
 - [ ] Hepsi bitince `js/urunler.js` içinde `hazirlik: true` değerini `false` yapın. Üstteki şerit kalkar ve site Google'a açılır.
 
 ## Ürün ekleme, fiyat değiştirme
@@ -32,6 +34,17 @@ Hepsi `js/urunler.js` dosyasında. GitHub'da dosyayı açın, kalem simgesine ba
 - **Raf:** ana sayfadaki rafta duran parçalar aynı dosyanın üstündeki `raf` listesindedir.
 
 Site boş görünürse son değişiklikte bir virgül ya da tırnak eksiktir. GitHub'da **History** bölümünden eski haline bakabilirsiniz.
+
+- **Kolay yol:** yayındaki sitede `urun-ekle.html` sayfasını açın. Fotoğrafı küçültür ve ürün kodunu sizin için yazar. Sayfa menüde görünmez.
+
+## Diğer ayarlar (`js/urunler.js` dosyasının üst kısmı)
+
+- **baslik:** ana sayfanın büyük başlığı.
+- **workshopTarihleri:** tarih ekleyince workshop sayfasında "Yaklaşan tarihler" bölümü açılır.
+- **yorumlar:** müşteriler `yorum-yaz.html` sayfasından puan ve yorumunu WhatsApp'a gönderir. "Sitede yayımlanabilir" diyenleri buraya ekleyin, ortalama puan kendiliğinden hesaplanır. Yalnızca gerçek yorumları, olduğu gibi ekleyin.
+- **Kargo soruları:** `index.html` içinde "Eline nasıl ulaşır?" bölümünde.
+
+- **ornekYorumlar:** taslak için örnek yorumlar. `hazirlik: false` olunca ya da ilk gerçek yorum eklenince kendiliğinden kalkar.
 
 ## Yazı tipleri
 

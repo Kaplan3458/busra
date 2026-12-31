@@ -11,6 +11,30 @@ const AYARLAR = {
   // Başında 90 olacak, boşluk ve + olmayacak
   whatsapp: "905315559825",
 
+  // Ana sayfanın büyük başlığı. Mevsime göre değiştirin: "Bu bahar rafta"
+  baslik: "Bu kış rafta",
+
+  // Workshop günleri. Boşken bölüm görünmez, tarihi geçenler kendiliğinden kalkar.
+  // Örnek satır:  { tarih: "2027-01-16", saat: "14.00", konu: "Kupa yapımı", yer: 4 },
+  workshopTarihleri: [
+  ],
+
+  // Müşteri yorumları. Yalnızca gerçek ve izin alınmış yorumları ekleyin. Boşken bölüm görünmez.
+  // puan 1 ile 5 arası, konu "workshop" ya da "ürün". Ortalama kendiliğinden hesaplanır.
+  // Workshop yorumları workshop sayfasında, hepsi ana sayfada görünür.
+  // Örnek satır:  { puan: 5, konu: "workshop", yazi: "Yorum metni", kisi: "Ad S." },
+  yorumlar: [
+  ],
+
+  // Taslak için örnek yorumlar. Bölümün altında "örnek" yazar.
+  // Yalnızca hazirlik: true iken ve gerçek yorum yokken görünür, yayında kendiliğinden kalkar.
+  ornekYorumlar: [
+    { puan: 5, konu: "workshop", yazi: "Çok keyifli bir gündü. Hiç deneyimim yoktu ama kendi kupamla eve döndüm." },
+    { puan: 5, konu: "workshop", yazi: "Arkadaşıma hediye kartı aldım, birlikte geldik. Atölye çok sıcak, anlatım çok sabırlıydı." },
+    { puan: 5, konu: "workshop", yazi: "İki saat nasıl geçti anlamadım. Parçamı fırından çıkmış halde görmek çok güzeldi." },
+    { puan: 5, konu: "ürün", yazi: "Kuşlu tabak fotoğraftakinden de güzel. Özenle paketlenmişti." }
+  ],
+
   kategoriler: ["Kupalar", "Tabaklar", "Figürler", "Yılbaşı", "Sonbahar"],
 
   // Ana sayfadaki rafta duran parçalar (ürünün id'si, fonu silinmiş görsel, raftaki genişliği)
@@ -51,7 +75,7 @@ const URUNLER = [
     kategoriler: ["Tabaklar"],
     aciklama: "Damarlarına kadar işlenmiş, koyu yeşil parlak sırlı bir incir yaprağı.",
     fotograflar: [{ dosya: "img/yaprak.jpg", tarif: "Koyu yeşil sırlı incir yaprağı tabak" }],
-    bilgiler: { "Bakım": "Elde yıkanmalı", "Teslimat": "Kargo ya da atölyeden" }
+    bilgiler: { "Ölçü": "24 x 22 cm", "Bakım": "Elde yıkanmalı", "Teslimat": "Kargo ya da atölyeden" }
   },
   {
     id: "fil-ve-kus",
@@ -64,7 +88,7 @@ const URUNLER = [
       { dosya: "img/fil.jpg", tarif: "Kulağına kuş konmuş gri fil figürü" },
       { dosya: "img/raf-fil.webp", tarif: "Fil figürü, düz fonda", duzFon: true }
     ],
-    bilgiler: { "Teslimat": "Kargo ya da atölyeden" }
+    bilgiler: { "Ölçü": "12 x 9 cm", "Teslimat": "Kargo ya da atölyeden" }
   },
   {
     id: "kosan-tilki-servis-tabagi",
@@ -74,7 +98,7 @@ const URUNLER = [
     kategoriler: ["Tabaklar", "Sonbahar"],
     aciklama: "Yapraklar, mantarlar ve atkısıyla koşan bir tilki. Benekli beyaz sır üstüne elde çizildi.",
     fotograflar: [{ dosya: "img/tilki.jpg", tarif: "Koşan tilki çizimli benekli servis tabağı" }],
-    bilgiler: { "Bakım": "Elde yıkanmalı", "Teslimat": "Kargo ya da atölyeden" }
+    bilgiler: { "Ölçü": "32 x 18 cm", "Bakım": "Elde yıkanmalı", "Teslimat": "Kargo ya da atölyeden" }
   },
   {
     id: "sosis-kopek-vazo",
@@ -87,7 +111,7 @@ const URUNLER = [
       { dosya: "img/sosis.jpg", tarif: "Kuyruğunda çiçek taşıyan sosis köpek vazo" },
       { dosya: "img/raf-sosis.webp", tarif: "Sosis köpek vazo, düz fonda", duzFon: true }
     ],
-    bilgiler: { "Teslimat": "Kargo ya da atölyeden" }
+    bilgiler: { "Ölçü": "20 cm uzunluk", "Teslimat": "Kargo ya da atölyeden" }
   },
   {
     id: "kuslu-tabak",
@@ -100,7 +124,7 @@ const URUNLER = [
       { dosya: "img/kus-tabak.jpg", tarif: "Kütük üstünde kuş çizimli tabak" },
       { dosya: "img/raf-tabak.webp", tarif: "Kuşlu tabak, düz fonda", duzFon: true }
     ],
-    bilgiler: { "Bakım": "Elde yıkanmalı", "Teslimat": "Kargo ya da atölyeden" }
+    bilgiler: { "Ölçü": "Çap 21 cm", "Bakım": "Elde yıkanmalı", "Teslimat": "Kargo ya da atölyeden" }
   },
   {
     id: "tatilci-kaz",
@@ -113,7 +137,7 @@ const URUNLER = [
       { dosya: "img/kaz.jpg", tarif: "Mayolu ve bavullu kaz figürü" },
       { dosya: "img/raf-kaz.webp", tarif: "Tatilci kaz, düz fonda", duzFon: true }
     ],
-    bilgiler: { "Teslimat": "Kargo ya da atölyeden" }
+    bilgiler: { "Ölçü": "18 cm yükseklik", "Teslimat": "Kargo ya da atölyeden" }
   },
   {
     id: "pelerinli-ordek-takimi",
@@ -123,7 +147,7 @@ const URUNLER = [
     kategoriler: ["Kupalar", "Tabaklar", "Sonbahar"],
     aciklama: "Turuncu pelerini ve kırmızı çizmeleriyle yağmura hazır bir ördek. Kupa ve tabak birlikte.",
     fotograflar: [{ dosya: "img/ordek-takim.jpg", tarif: "Pelerinli ördek çizimli kupa ve tabak" }],
-    bilgiler: { "Bakım": "Elde yıkanmalı", "Teslimat": "Kargo ya da atölyeden" }
+    bilgiler: { "Tabak": "22 cm", "Kupa": "300 ml", "Bakım": "Elde yıkanmalı", "Teslimat": "Kargo ya da atölyeden" }
   },
   {
     id: "yilbasi-kupasi",
@@ -136,7 +160,7 @@ const URUNLER = [
       { dosya: "img/yilbasi-kupa.jpg", tarif: "Üst üste duran iki benekli yılbaşı kupası" },
       { dosya: "img/raf-kupalar.webp", tarif: "Yılbaşı kupaları, düz fonda", duzFon: true }
     ],
-    bilgiler: { "Bakım": "Elde yıkanmalı", "Teslimat": "Kargo ya da atölyeden" }
+    bilgiler: { "Ölçü": "350 ml", "Bakım": "Elde yıkanmalı", "Teslimat": "Kargo ya da atölyeden" }
   },
   {
     id: "yilbasi-takimi",
@@ -146,7 +170,7 @@ const URUNLER = [
     kategoriler: ["Kupalar", "Tabaklar", "Yılbaşı"],
     aciklama: "Kırmızı kenarlı bir tabak ve iki kupa. Üstünde küçük yılbaşı çizimleri var.",
     fotograflar: [{ dosya: "img/yilbasi-takim.jpg", tarif: "Kırmızı kenarlı yılbaşı tabağı ve iki kupa" }],
-    bilgiler: { "Bakım": "Elde yıkanmalı", "Teslimat": "Kargo ya da atölyeden" }
+    bilgiler: { "Tabak": "24 cm", "Kupa": "300 ml, iki adet", "Bakım": "Elde yıkanmalı", "Teslimat": "Kargo ya da atölyeden" }
   },
   {
     id: "yilbasi-cuceleri",
@@ -156,6 +180,6 @@ const URUNLER = [
     kategoriler: ["Figürler", "Yılbaşı"],
     aciklama: "Sivri şapkalı, uzun sakallı üç cüce. Fiyat üçü içindir.",
     fotograflar: [{ dosya: "img/cuceler.jpg", tarif: "Kırmızı ve yeşil şapkalı üç yılbaşı cücesi" }],
-    bilgiler: { "Teslimat": "Kargo ya da atölyeden" }
+    bilgiler: { "Ölçü": "14 ile 18 cm arası", "Teslimat": "Kargo ya da atölyeden" }
   }
 ];
